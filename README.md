@@ -58,17 +58,6 @@ I build artificial intelligence that companies can use, and I publish research o
 
 <br>
 
-### Getting to know me
-
-<img src="assets/desk.webp" width="100%" alt="A desk at night, with a window over a city and a monitor that types four sentences: I question good news, I keep it practical, I listen first, I pass it on.">
-
-- **I question good news.** One of my models found every animal in its test photos. That looked too good, so I traced it to near-identical photos in training and testing, rebuilt the data and [published the audit](https://github.com/pinv01-1159/yolo-macro-detect/blob/main/docs/leakage_analysis.md).
-- **I keep it practical.** The best model is the one people can afford to run. For handwritten invoices, that meant one that works on an ordinary processor.
-- **I listen first.** I've worked side by side with biologists, and gathered requirements directly from clients.
-- **I pass it on.** I taught Python in an open course for beginners, and I've volunteered at Teletón.
-
-<br>
-
 <img src="assets/paper.webp" width="100%" alt="Four papers so far. Three at IEEE CHILECON 2025 and one accepted by SN Computer Science. In the background, waves from two slits interfere.">
 
 ### Publications
@@ -100,8 +89,6 @@ Led by Diego Palacios, with Derlis O. Gregor, Mario Arzamendia, Fabián Palacios
 <img src="assets/stack.svg" width="100%" alt="Tools: Python, PyTorch, TensorFlow, Keras, scikit-learn, Ultralytics, OpenCV, vLLM, Weights and Biases, FastAPI, Django, Docker, PostgreSQL, Redis, TypeScript, React, Next.js, Spring Boot, Google Cloud, Linux, Qiskit, PennyLane, Cirq, OpenQASM.">
 
 <br>
-
-<img src="https://raw.githubusercontent.com/gsmkev/gsmkev/output/contributions.svg" width="100%" alt="My GitHub contributions over the last year as a field of glowing columns.">
 
 <p align="center">
   Working on machine learning or quantum computing?<br>
