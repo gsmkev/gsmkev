@@ -9,71 +9,31 @@
   <a href="mailto:gsmkev@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email"></a>
 </p>
 
-I'm an informatics engineer from Paraguay working on machine learning in research and in production. I'm a software engineer at Fintech Inversiones, where I spent most of 2026 in the R&D team building OCR, retrieval and language model systems. I'm enrolled in the master's in artificial intelligence at FIUNA, and quantum computing is where I want to take all of this next.
+I build artificial intelligence that companies can use, and I publish research on it. I'm an informatics engineer in Paraguay, working at a fintech and studying for a master's in AI.
 
-<table>
-<tr>
-<td width="33%" valign="top">
+### At a glance
 
-<h3>ML researcher</h3>
-
-Computer vision and optimization. I compare YOLO and RF-DETR models under equal conditions, test how they hold up when images change, and audit datasets for leakage.
-
-</td>
-<td width="33%" valign="top">
-
-<h3>AI engineer</h3>
-
-Document OCR served with vLLM on our own hardware, a fine-tuned handwriting model that runs on CPU, and RAG over PostgreSQL with pgvector.
-
-</td>
-<td width="33%" valign="top">
-
-<h3>Quantum engineer, in training</h3>
-
-Where I'm heading. I'm starting from machine learning and optimization, the two areas I want to bring to quantum computing.
-
-</td>
-</tr>
-</table>
+| | |
+|:--|:--|
+| **Now** | Software engineer at **Fintech Inversiones**, a payments and remittances company. I joined in January 2026 as an R&D engineer working on AI |
+| **What I've built** | AI that reads documents and handwritten invoices, search that answers questions from a company's own files, and computer vision that measures water quality |
+| **Research** | **4 papers**: 3 at IEEE conferences and 1 accepted by a Springer Nature journal |
+| **Main tools** | Python, PyTorch, language models, computer vision, FastAPI, Docker, PostgreSQL |
+| **Next** | Quantum computing applied to AI |
 
 <br>
 
-<img src="assets/paper.webp" width="100%" alt="Four papers so far. Three at IEEE CHILECON 2025 and one accepted by SN Computer Science. In the background, waves from two slits interfere.">
-
-### Publications
-
-**From Sensing to Signal Actuation: A Multi-Rate System for Adaptive Urban Traffic Control**<br>
-SN Computer Science, Springer Nature. Accepted for publication, 2026.<br>
-Led by María J. Duarte, with Marcos D. Villagra and Derlis O. Gregor. [Data](https://github.com/pinv01-25/experimental-data)
-
-**Scalable and Decentralized Urban Traffic Optimization with Verifiable Storage for Smart City Deployments**<br>
-IEEE CHILECON 2025, pp. 459–464. First author.<br>
-With María J. Duarte, Marcos D. Villagra and Derlis O. Gregor. [Paper](https://ieeexplore.ieee.org/document/11476672) and [code](https://github.com/pinv01-25)
-
-**Automated Water-Quality Assessment via YOLO Detection of Aquatic Macroinvertebrate Bioindicators**<br>
-IEEE CHILECON 2025, pp. 508–515.<br>
-With Vanessa Carmona, Angelica Torres, Claudia Gómez-Leguizamón, Osvaldo D. Frutos, Regina León-Ovelar and Derlis O. Gregor. [Code](https://github.com/pinv01-1159/yolo-macro-detect)
-
-**Occlusion-Proof Vehicle Counting Using Computer Vision and Artificial Intelligence**<br>
-IEEE CHILECON 2025, pp. 489–496.<br>
-Led by Diego Palacios, with Derlis O. Gregor, Mario Arzamendia, Fabián Palacios and Sergio Toral Marín. [Paper](https://ieeexplore.ieee.org/document/11476538)
-
-**Talks.** IEEE CHILECON 2025 in Valparaíso, Chile, and the III Congreso Paraguayo de Informática (SPInfo 2025).
-
-<br>
-
-<img src="assets/loss.webp" width="100%" alt="A glowing loss landscape. A path descends from technical high school in 2018 to informatics engineering in 2021, a first developer job in 2022, ML research and three IEEE papers in 2025, and AI engineering and a first journal paper in 2026, then crosses a ridge into a deeper valley labeled quantum engineering.">
+<img src="assets/loss.webp" width="100%" alt="My path so far: technical high school in 2018, informatics engineering in 2021, first developer job in 2022, machine learning research and three IEEE papers in 2025, AI engineer and first journal paper in 2026. Next, quantum engineering.">
 
 ### Experience
 
 | | |
 |:--|:--|
-| **Fintech Inversiones**<br>2026 to now | **Software engineer**, previously **R&D engineer**. OCR in production, fine-tuning, RAG, and integrations for international remittances |
-| **ArtICS Lab**<br>2025 to 2026 | **Deep learning researcher.** Training and evaluation pipelines over 9,215 images for a CONACYT project on water quality |
-| **Powervision**<br>2025 to 2026 | **Machine learning researcher.** Re-ranking for real-time face recognition |
-| **Compañía Biotecnica**<br>2025 | **Python engineer.** Workflow engine in Django, data extraction agents and language-based search |
-| **FIUNA**<br>2025 | **Data science researcher.** Traffic signal control with fuzzy logic and particle swarm optimization |
+| **Fintech Inversiones**<br>2026 to now | **Software engineer**, previously **R&D engineer**. Document-reading AI (OCR), language models over company data (RAG), and integrations for international remittances |
+| **ArtICS Lab**<br>2025 to 2026 | **Deep learning researcher.** Trained AI to recognize river animals in photos and rate water quality, for a national research project (CONACYT) |
+| **Powervision**<br>2025 to 2026 | **Machine learning researcher.** Improved real-time face recognition |
+| **Compañía Biotecnica**<br>2025 | **Python engineer.** Workflow engine for a business system, AI that extracts data, and search in plain language |
+| **FIUNA**<br>2025 | **Data science researcher.** Traffic lights that adjust to demand, tested in simulation |
 | **Sebaot Software**<br>2022 to 2023 | **Software developer.** Custom systems in Delphi and Firebird |
 
 ### Education
@@ -98,7 +58,43 @@ Led by Diego Palacios, with Derlis O. Gregor, Mario Arzamendia, Fabián Palacios
 
 <br>
 
+<img src="assets/paper.webp" width="100%" alt="Four papers so far. Three at IEEE CHILECON 2025 and one accepted by SN Computer Science. In the background, waves from two slits interfere.">
+
+### Publications
+
+**From Sensing to Signal Actuation: A Multi-Rate System for Adaptive Urban Traffic Control**<br>
+A traffic light system that senses congestion and adjusts in real time.<br>
+SN Computer Science, Springer Nature. Accepted for publication, 2026.<br>
+Led by María J. Duarte, with Marcos D. Villagra and Derlis O. Gregor. [Data](https://github.com/pinv01-25/experimental-data)
+
+**Scalable and Decentralized Urban Traffic Optimization with Verifiable Storage for Smart City Deployments**<br>
+Coordinating traffic lights across a city, with records anyone can verify.<br>
+IEEE CHILECON 2025, pp. 459–464. First author.<br>
+With María J. Duarte, Marcos D. Villagra and Derlis O. Gregor. [Paper](https://ieeexplore.ieee.org/document/11476672) and [code](https://github.com/pinv01-25)
+
+**Automated Water-Quality Assessment via YOLO Detection of Aquatic Macroinvertebrate Bioindicators**<br>
+Rating how clean a river is from photos of the animals living in it.<br>
+IEEE CHILECON 2025, pp. 508–515.<br>
+With Vanessa Carmona, Angelica Torres, Claudia Gómez-Leguizamón, Osvaldo D. Frutos, Regina León-Ovelar and Derlis O. Gregor. [Code](https://github.com/pinv01-1159/yolo-macro-detect)
+
+**Occlusion-Proof Vehicle Counting Using Computer Vision and Artificial Intelligence**<br>
+Counting vehicles on video even when they block each other.<br>
+IEEE CHILECON 2025, pp. 489–496.<br>
+Led by Diego Palacios, with Derlis O. Gregor, Mario Arzamendia, Fabián Palacios and Sergio Toral Marín. [Paper](https://ieeexplore.ieee.org/document/11476538)
+
+**Talks.** IEEE CHILECON 2025 in Valparaíso, Chile, and the III Congreso Paraguayo de Informática (SPInfo 2025).
+
+<br>
+
 <img src="assets/stack.svg" width="100%" alt="Tools: Python, PyTorch, TensorFlow, Keras, scikit-learn, Ultralytics, OpenCV, vLLM, Weights and Biases, FastAPI, Django, Docker, PostgreSQL, Redis, TypeScript, React, Next.js, Spring Boot, Google Cloud, Linux, Qiskit, PennyLane, Cirq, OpenQASM.">
+
+<br>
+
+### Exploring quantum computing
+
+Quantum computers solve some problems in a different way from ordinary ones. This is a small experiment I use to learn how. It runs on a simulator. **[See the code](scripts/search.py)**
+
+<img src="assets/search.svg" width="100%" alt="Finding one prize hidden in eight boxes. An ordinary computer opens them one at a time and needs 7 checks. A quantum search is 95% sure after 2 steps.">
 
 <br>
 
