@@ -98,7 +98,7 @@ Led by Diego Palacios, with Derlis O. Gregor, Mario Arzamendia, Fabián Palacios
 
 <br>
 
-<img src="assets/stack.svg" width="100%" alt="Tools: Python, PyTorch, TensorFlow, Keras, scikit-learn, Ultralytics, OpenCV, vLLM, Weights and Biases, FastAPI, Django, Docker, PostgreSQL, Redis, TypeScript, React, Next.js, Spring Boot, Google Cloud, Linux.">
+<img src="assets/stack.svg" width="100%" alt="Tools: Python, PyTorch, TensorFlow, Keras, scikit-learn, Ultralytics, OpenCV, vLLM, Weights and Biases, FastAPI, Django, Docker, PostgreSQL, Redis, TypeScript, React, Next.js, Spring Boot, Google Cloud, Linux, Qiskit, PennyLane, Cirq, OpenQASM.">
 
 <br>
 
