@@ -9,7 +9,7 @@
   <a href="mailto:gsmkev@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email"></a>
 </p>
 
-I build artificial intelligence that companies can use, and I publish research on it. I'm an informatics engineer in Paraguay, working at a fintech and studying for a master's in AI.
+I build artificial intelligence that companies can use, and I publish research on it. I'm a computer engineer in Paraguay, working at a fintech and studying for a master's in AI.
 
 ### At a glance
 
@@ -23,7 +23,7 @@ I build artificial intelligence that companies can use, and I publish research o
 
 <br>
 
-<img src="assets/loss.webp" width="100%" alt="My path so far: technical high school in 2018, informatics engineering in 2021, first developer job in 2022, machine learning research and three IEEE papers in 2025, AI engineer and first journal paper in 2026. Next, quantum engineering.">
+<img src="assets/path.webp" width="100%" alt="My path so far, drawn as a climb: computer engineering in 2021, first developer job in 2022, AI researcher with 3 papers in 2025, AI engineer in fintech in 2026. Next, quantum computing.">
 
 ### Experience
 
@@ -42,7 +42,7 @@ I build artificial intelligence that companies can use, and I publish research o
 |:--|:--|
 | **Master's in Artificial Intelligence** | FIUNA, National University of Asunción. Enrolled |
 | **Applied Machine Learning and Deep Learning** | FIUNA, 180-hour professional diploma, 2026 |
-| **Informatics Engineering** | FPUNA, National University of Asunción, 2021 to 2025. [Thesis](https://github.com/majodkw/tesis) |
+| **Computer Engineering** | FPUNA, National University of Asunción, 2021 to 2025. [Thesis](https://github.com/majodkw/tesis) |
 
 <details>
 <summary><b>Certifications</b></summary>
