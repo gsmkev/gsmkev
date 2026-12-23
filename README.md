@@ -92,9 +92,17 @@ Led by Diego Palacios, with Derlis O. Gregor, Mario Arzamendia, Fabián Palacios
 
 ### Exploring quantum computing
 
-Quantum computers solve some problems in a different way from ordinary ones. This is a small experiment I use to learn how. It runs on a simulator. **[See the code](scripts/search.py)**
+Quantum computers solve some problems in a different way from ordinary ones. These are two small experiments I use to learn how. Both run on a simulator.
 
 <img src="assets/search.svg" width="100%" alt="Finding one prize hidden in eight boxes. An ordinary computer opens them one at a time and needs 7 checks. A quantum search is 95% sure after 2 steps.">
+
+The percentages come from running the search in Qiskit. **[See the code](scripts/search.py)**
+
+<br>
+
+<a href="https://github.com/gsmkev/quantum-duel"><img src="https://raw.githubusercontent.com/gsmkev/quantum-duel/main/duel.webp" width="100%" alt="A quantum AI and a classical AI learn to separate red dots from blue dots side by side, next to the running score."></a>
+
+The two AIs are the same size and get the same training. The result so far: each is better at some shapes, and many rounds end in a tie. **[See the code and all results](https://github.com/gsmkev/quantum-duel)**
 
 <br>
 
